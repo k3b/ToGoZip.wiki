@@ -1,0 +1,1 @@
+ToGoZip is a small app that adds as "Add2Zip" menuitem to the andriod "share/send" menu that adds the currently selected file(s)/folder to "copy/2go.zip"

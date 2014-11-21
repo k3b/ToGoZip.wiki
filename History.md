@@ -1,4 +1,4 @@
-## v0.2.2.20141120
+## [v0.2.2.20141120](https://github.com/k3b/ToGoZip/issues?q=milestone%3Av0.2.2.20141120)
 * Added Settings Activity to define zip-file.</li>
 * Added Settings Debug Mode: Debug Messages copied to clipboard and added to LogCat.</li>
 * Added this About-Box in Settings.</li>

@@ -1,7 +1,7 @@
-## v0.2.2.???? (planed)
-* settings dialog
-* settings/DebugLoggen => logged to clipboard.
-* settings-about
+## v0.2.2.20141120
+* Added Settings Activity to define zip-file.</li>
+* Added Settings Debug Mode: Debug Messages copied to clipboard and added to LogCat.</li>
+* Added this About-Box in Settings.</li>
 
 ## v0.1.1.20141109 - first version
 * gui disabled because not implemented yet

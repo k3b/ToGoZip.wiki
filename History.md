@@ -1,4 +1,8 @@
+## work in progress, not released yet
+* [#2 Added support for non file content](https://github.com/k3b/ToGoZip/issues/2): text, internet-urls, Clipboard 
+
 ## [v0.2.2.20141120](https://github.com/k3b/ToGoZip/issues?q=milestone%3Av0.2.2.20141120)
+* released on [fdroid](https://f-droid.org/repository/browse/?fdid=de.k3b.android.toGoZip) 
 * Added Settings Activity to define zip-file.</li>
 * Added Settings Debug Mode: Debug Messages copied to clipboard and added to LogCat.</li>
 * Added this About-Box in Settings.</li>

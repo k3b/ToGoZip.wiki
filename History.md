@@ -1,5 +1,6 @@
-## work in progress, not released yet
-* [#2 Added support for non file content](https://github.com/k3b/ToGoZip/issues/2): text, internet-urls, Clipboard 
+## v1.0.6.20141207
+* [#2 Added support for non file content](https://github.com/k3b/ToGoZip/issues/2): text, internet-urls, Clipboard: Short texts will be collected in one file; long texts get one file per long text.
+* Added german translations
 
 ## [v0.2.2.20141120](https://github.com/k3b/ToGoZip/issues?q=milestone%3Av0.2.2.20141120)
 * released on [fdroid](https://f-droid.org/repository/browse/?fdid=de.k3b.android.toGoZip) 

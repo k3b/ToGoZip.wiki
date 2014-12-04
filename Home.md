@@ -23,4 +23,5 @@ that should be transfered to the desctop-pcs-s calendar.
 * The Adroid must have external storage (aka sdcard) where the zip file is written to.
 
 [Changelog](https://github.com/k3b/toGoZip/wiki/History)
+
 [Technical Features](https://github.com/k3b/toGoZip/wiki/Features)

@@ -8,17 +8,17 @@ ToGOZip adds "Add To Zip" for the android system-events View/Send/SendTo/SendMul
 - Texts with 150 or more chars will be aded to a seperate file /text.txt or a renamed /text(1).txt, /text(2).txt, /text(3).txt, ....
   - example: 
     - after adding "some loo.....ng text" "2go.zip" contains /text.txt which contains "some loo.....ng text"
---- after adding "some ohter loo.....ng text" 2go.zip contains /text.txt with "some loo.....ng text" and /text(1).txt with "some other loo.....ng text"
+    - after adding "some ohter loo.....ng text" 2go.zip contains /text.txt with "some loo.....ng text" and /text(1).txt with "some other loo.....ng text"
 - Texts shorter than 150 chars will be prepended to exactly one file /texts.txt. new texts come before old texts.
--- example: 
---- after adding "http://www.url.net/hello.htm" and then adding "this is some text" 2go.zip contains /texts.txt with 
------ this is some text
------ http://www.url.net/hello.htm
+  - example: 
+    - after adding "http://www.url.net/hello.htm" and then adding "this is some text" 2go.zip contains /texts.txt with 
+      - this is some text
+      - http://www.url.net/hello.htm
 - if short texts are added on different calendar-dates there will be a separation line with date in the /texts.txt so you can see when the text was added.
--- example:
---- this is some text
---- ------------------- 2014-12-02 --------------------------
---- http://www.url.net/hello.htm" 2go.zip contains /texts.txt which contains http://www.url.net/hello.htm
+  - example:
+    - this is some text
+    - ------------------- 2014-12-02 --------------------------
+    - http://www.url.net/hello.htm" 2go.zip contains /texts.txt which contains http://www.url.net/hello.htm
 - every generated file for text gets a banner "Collected with ToGoZip Version w.x.y.z"
 
 The defaultvalues "file://sdcard/copy/2go.zip", text.txt, texts.txt and "150 chars" can be modified in the settings page.

@@ -1,4 +1,5 @@
-## v1.0.6.20141207
+## [v1.0.6.20141207](https://github.com/k3b/ToGoZip/milestones/v1.0.6.20141207)
+* feature complete
 * [#2 Added support for non file content](https://github.com/k3b/ToGoZip/issues/2): text, internet-urls, Clipboard: Short texts will be collected in one file; long texts get one file per long text.
 * Added german translations
 

@@ -6,8 +6,8 @@ ToGOZip adds "Add To Zip" for the android system-events View/Send/SendTo/SendMul
 - if there is a file with the same name but a different last-modified-date inside "2go.zip" the file will be renamed in the zip
 -- example: if adding file://sdcard/hello.txt and there is already a /hello.txt inside "2go.zip" with a differend last-modified-date the file will be added as /hello(1).txt
 - Texts with 150 or more chars will be aded to a seperate file /text.txt or a renamed /text(1).txt, /text(2).txt, /text(3).txt, ....
--- example: 
---- after adding "some loo.....ng text" "2go.zip" contains /text.txt which contains "some loo.....ng text"
+  - example: 
+    - after adding "some loo.....ng text" "2go.zip" contains /text.txt which contains "some loo.....ng text"
 --- after adding "some ohter loo.....ng text" 2go.zip contains /text.txt with "some loo.....ng text" and /text(1).txt with "some other loo.....ng text"
 - Texts shorter than 150 chars will be prepended to exactly one file /texts.txt. new texts come before old texts.
 -- example: 

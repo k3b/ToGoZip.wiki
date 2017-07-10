@@ -1,3 +1,6 @@
+Next release (not published yet)
+* japanese traslation by naofun)
+
 ## [v1.0.8.170626](https://github.com/k3b/ToGoZip/releases/tag/v1.0.8.170626)
 * maintenanace release 
 * linked against more up to date libs

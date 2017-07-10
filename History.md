@@ -1,3 +1,8 @@
+## [v1.0.8.170626](https://github.com/k3b/ToGoZip/releases/tag/v1.0.8.170626)
+* maintenanace release 
+* linked against more up to date libs
+* build-fixes
+
 ## [v1.0.6.20141207](https://github.com/k3b/ToGoZip/milestones/v1.0.6.20141207)
 * feature complete
 * [#2 Added support for non file content](https://github.com/k3b/ToGoZip/issues/2): text, internet-urls, Clipboard: Short texts will be collected in one file; long texts get one file per long text.

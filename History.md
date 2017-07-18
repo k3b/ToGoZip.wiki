@@ -1,5 +1,7 @@
 Next release (not published yet)
-* japanese translation by naofum)
+* [#4 japanese translation](https://github.com/k3b/ToGoZip/issues/4) by naofum
+* [#5 french translation](https://github.com/k3b/ToGoZip/issues/5) by Poussinou
+* [#6 Added setting **Language**:](https://github.com/k3b/ToGoZip/issues/6) Allows to set gui language. Default is (device language).
 
 ## [v1.0.8.170626](https://github.com/k3b/ToGoZip/releases/tag/v1.0.8.170626)
 * maintenanace release 

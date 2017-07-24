@@ -27,3 +27,4 @@ that should be transfered to the desctop-pcs-s calendar.
 [Changelog](https://github.com/k3b/toGoZip/wiki/History)
 
 [Technical Features](https://github.com/k3b/toGoZip/wiki/Features)
+

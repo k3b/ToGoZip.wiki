@@ -1,5 +1,10 @@
 Next release (not published yet)
 
+* [#6 Bengali translation](https://github.com/k3b/ToGoZip/issues/6) by Md Rokonuzzaman Rifat (mrrifat1)
+* [#6 Spanish translation](https://github.com/k3b/ToGoZip/issues/6) by NeHoMaR
+* [#6 Turkish translation](https://github.com/k3b/ToGoZip/issues/6) by ozmodias
+* [#6 Chinese Simplified translation](https://github.com/k3b/ToGoZip/issues/6) by daijia
+
 ## [v1.0.9.170725](https://github.com/k3b/ToGoZip/releases/tag/v1.0.9.170725)
 
 * [#4 japanese translation](https://github.com/k3b/ToGoZip/issues/4) by naofum

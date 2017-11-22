@@ -1,4 +1,4 @@
-# ToGoZip: "Add To Zip" for android's share/send menu.
+# ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png) ToGoZip: "Add To Zip" for android's share/send menu.
 
 Easy collection of files from every supporting app into one zip-file while
 beeing 'on the go' or offline.
@@ -27,3 +27,8 @@ that should be transfered to the desctop-pcs-s calendar.
 [Changelog](https://github.com/k3b/toGoZip/wiki/History)
 
 [Technical Features](https://github.com/k3b/toGoZip/wiki/Features)
+
+
+![](https://raw.githubusercontent.com/k3b/ToGoZip/master/fastlane/metadata/android/en-US/images/1-send.png)
+
+![](https://github.com/k3b/ToGoZip/raw/master/fastlane/metadata/android/en-US/images/2-settings.png)

@@ -1,3 +1,5 @@
+# ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png)
+
 <b><i>\'==&gt; Zip\'</i></b>
  f&uuml;r Androids <i>'senden'</i> Men&uuml;: <br/>
  <br/>
@@ -16,3 +18,7 @@
  href='http://f-droid.org/wiki/page/de.k3b.android.calendar.ics.adapter'>ics-files)</a>&nbsp;
  zu sammeln, die sp&auml;ter in den Desctop-Pcs-s Kalender &uuml;bertragen werden sollen. <br/>
 <br/>
+
+![](https://raw.githubusercontent.com/k3b/ToGoZip/master/fastlane/metadata/android/en-US/images/1-send.png)
+
+![](https://github.com/k3b/ToGoZip/raw/master/fastlane/metadata/android/en-US/images/2-settings.png)

@@ -23,11 +23,12 @@ ToGOZip adds "Add To Zip" for the android system-events View/Send/SendTo/SendMul
 
 The defaultvalues "file://sdcard/copy/2go.zip", text.txt, texts.txt and "150 chars" can be modified in the settings page.
 
-ToGOZip "Add To Zip" iterpretes these types of eventdata
+ToGOZip "Add To Zip" interpretes these types of eventdata
 - if the eventdata is a local file with a file://-uri this local file is added to the rootdirectory of the zip.
 - if the eventdata is a local folder with a file://-uri the content of the folder and all sub-folders are added to the zip with a correspondig zip-directory.
 - if the eventdata is a content://-uri that can be translated to a local file, this file is added to the rootdirectory of the zip. This works for media data of type picture, video or audio.
-- if the eventdata is a contet:// or file://-uri of a local file or folder that does not exist or that is not global readable, this uri is added as text-content to a text-file
+- if the eventdata is a content:// or file://-uri of a local file or folder that does not exist or that is not global readable, this uri is added as text-content to a text-file
 - if the eventdata is some non-local uri (http:, https:, ftp:), this uri is added as text-content to a text-file
 - if the eventdata is text or can be interpretet as text, this text is added as content to a text-file
 
+![](https://github.com/k3b/ToGoZip/raw/master/fastlane/metadata/android/en-US/images/2-settings.png)

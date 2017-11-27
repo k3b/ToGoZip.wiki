@@ -1,4 +1,4 @@
-# Technical Features
+# ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png) Technical Features
 
 ToGOZip adds "Add To Zip" for the android system-events View/Send/SendTo/SendMultible
 

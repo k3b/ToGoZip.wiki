@@ -28,7 +28,6 @@ that should be transfered to the desctop-pcs-s calendar.
 
 [Technical Features](https://github.com/k3b/toGoZip/wiki/Features)
 
-
 ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/fastlane/metadata/android/en-US/images/1-send.png)
 
 ![](https://github.com/k3b/ToGoZip/raw/master/fastlane/metadata/android/en-US/images/2-settings.png)

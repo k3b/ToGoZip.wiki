@@ -1,9 +1,16 @@
-Next release (not published yet)
+# ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png)  ToGoZip history.
+
+
+## Next release (not published yet)
+
+
+## [v1.0.10.171128](https://github.com/k3b/ToGoZip/releases/tag/v1.0.10.171128)
 
 * [#6 Bengali translation](https://github.com/k3b/ToGoZip/issues/6) by Md Rokonuzzaman Rifat (mrrifat1)
 * [#6 Spanish translation](https://github.com/k3b/ToGoZip/issues/6) by NeHoMaR
 * [#6 Turkish translation](https://github.com/k3b/ToGoZip/issues/6) by ozmodias
 * [#6 Chinese Simplified translation](https://github.com/k3b/ToGoZip/issues/6) by daijia
+* Prepared for fordroid localized app translations for en-US, ja-JP, fr-FR, zh-CN, tr-TR, bn-BD, es-ES, de-DE
 
 ## [v1.0.9.170725](https://github.com/k3b/ToGoZip/releases/tag/v1.0.9.170725)
 

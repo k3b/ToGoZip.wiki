@@ -6,12 +6,14 @@ English:
 
 Other languages:
 
-* [bn bengali বাঙালি](https://github.com/k3b/toGoZip/wiki/bn-home)
-* [de german Deutsch](https://github.com/k3b/toGoZip/wiki/de-home)
+* [bn Bengali বাঙালি](https://github.com/k3b/toGoZip/wiki/bn-home)
+* [de German Deutsch](https://github.com/k3b/toGoZip/wiki/de-home)
 * [es Spanish Espanol](https://github.com/k3b/toGoZip/wiki/es-home)
-* [fr french Français](https://github.com/k3b/toGoZip/wiki/fr-home)
+* [fr French Français](https://github.com/k3b/toGoZip/wiki/fr-home)
+* hi Hindi ंदी
 * [id Indonesian Indonesia](https://github.com/k3b/toGoZip/wiki/id-home)
-* [ja japanese 日本人](https://github.com/k3b/toGoZip/wiki/ja-home)
-* [tr turkish Türk](https://github.com/k3b/toGoZip/wiki/tr-home)
+* [ja Japanese 日本人](https://github.com/k3b/toGoZip/wiki/ja-home)
+* [nl Dutch Nederlands](https://github.com/k3b/toGoZip/wiki/nl-home)
+* [tr Turkish Türk](https://github.com/k3b/toGoZip/wiki/tr-home)
 * [zh-CN simplified Chinese 简体中文](https://github.com/k3b/toGoZip/wiki/zh-CN-home)
 * [zh-TW traditional Chinese 繁体中文](https://github.com/k3b/toGoZip/wiki/zh-TW-home)

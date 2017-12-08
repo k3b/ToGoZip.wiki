@@ -1,15 +1,15 @@
 # ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png)
 
-<b><i>\'==&gt; Zip\'</i></b>
+<b><i> '==&gt; Zip '</i></b>
  f&uuml;r Androids <i>'senden'</i> Men&uuml;: <br/>
  <br/>
  Einfaches Einsammeln von Dateien, Ordnern, Internetaddressen, Texten in eine gemeinsame Zip-Datei
- aus allen Apps heraus, die die Android-Funktion <i>\'Senden\'</i> unterst&uuml;tzen.<br/>
+ aus allen Apps heraus, die die Android-Funktion <i> 'Senden '</i> unterst&uuml;tzen.<br/>
  <br/>
- Das englische <i>\'ToGo\'</i> bedeutet frei &uuml;bersetzt <i>\'w&auml;hrend man unterwegs oder offline ist\'</i>.<br/>
+ Das englische <i> 'ToGo '</i> bedeutet frei &uuml;bersetzt <i> 'w&auml;hrend man unterwegs oder offline ist '</i>.<br/>
 <br/>
  Diese Einsammeldatei <i>2go.zip</i> ist wie ein Koffer, in den man
- von fast &uuml;berall aus (aus Apps, die <i>\'Senden\'</i> unterst&uuml;tzen)
+ von fast &uuml;berall aus (aus Apps, die <i> 'Senden '</i> unterst&uuml;tzen)
  verschiedene Dinge (Dateien) legen kann und der &uuml;berall hin reisen kann (per email,
  bluetooth,&nbsp;nfc).<br/>
 <br/>

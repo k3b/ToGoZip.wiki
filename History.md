@@ -3,6 +3,12 @@
 
 ## Next release (not published yet)
 
+* Translation: Indonesian (by isaideureka)
+* Translation: Chinese Traditional (by incrediblesnow)
+* Translation: Nederlands (Dutch) by Omer Surer (omersurer)
+* Translation update: Chinese Simplified (by daijia)
+* Translation update: Turkish by vitruvianman
+* Translation all: fixe technical problems with encodig, newline, html escaping
 
 ## [v1.0.10.171128](https://github.com/k3b/ToGoZip/releases/tag/v1.0.10.171128)
 

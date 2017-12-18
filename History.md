@@ -7,6 +7,7 @@
 * Translation: Chinese Traditional (by incrediblesnow)
 * Translation: Nederlands (Dutch) by Omer Surer (omersurer)
 * Translation: Português (Portuguese) by Miguel Dos Reis (siersod)
+* Translation: Magyar (Hungarian) by csongorhunt
 * Translation update: Chinese Simplified (by daijia)
 * Translation update: Turkish by vitruvianman
 * Translation all: fixe technical problems with encodig, newline, html escaping

@@ -10,6 +10,7 @@ App and internet homepage available in these languages:<ul>
 <a href="https://github.com/k3b/toGoZip/wiki/es-home">es</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/fr-home">fr</a>,&nbsp;
 hi,&nbsp;
+<a href="https://github.com/k3b/toGoZip/wiki/hu-home">hu</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/id-home">id</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/ja-home">ja</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/nl-home">nl</a>,&nbsp;

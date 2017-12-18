@@ -11,6 +11,7 @@ Other languages:
 * [es Spanish Espanol](https://github.com/k3b/toGoZip/wiki/es-home)
 * [fr French Français](https://github.com/k3b/toGoZip/wiki/fr-home)
 * hi Hindi ंदी
+* [hu Hungarian Magyar](https://github.com/k3b/toGoZip/wiki/hu-home)
 * [id Indonesian Indonesia](https://github.com/k3b/toGoZip/wiki/id-home)
 * [ja Japanese 日本人](https://github.com/k3b/toGoZip/wiki/ja-home)
 * [nl Dutch Nederlands](https://github.com/k3b/toGoZip/wiki/nl-home)

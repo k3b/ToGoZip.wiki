@@ -15,6 +15,7 @@
 * Translation: Português (Portuguese) by Miguel Dos Reis (siersod)
 * Translation: Magyar (Hungarian) by csongorhunt
 * Translation: Norsk (Norwegian) by hjalmarcoin
+* Translation: Polish by mejser
 * Translation update: Chinese Simplified (by daijia)
 * Translation update: Turkish by vitruvianman
 * Translation all: fixe technical problems with encodig, newline, html escaping

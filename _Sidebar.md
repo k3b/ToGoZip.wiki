@@ -16,6 +16,7 @@ Other languages:
 * [ja Japanese 日本人](https://github.com/k3b/toGoZip/wiki/ja-home)
 * [nl Dutch Nederlands](https://github.com/k3b/toGoZip/wiki/nl-home)
 * [no Norsk Norwegian](https://github.com/k3b/toGoZip/wiki/no-home)
+* [pl Polish Polskie](https://github.com/k3b/toGoZip/wiki/pl-home)
 * [pt Portuguese Português](https://github.com/k3b/toGoZip/wiki/pt-home)
 * [tr Turkish Türk](https://github.com/k3b/toGoZip/wiki/tr-home)
 * [zh-CN simplified Chinese 简体中文](https://github.com/k3b/toGoZip/wiki/zh-CN-home)

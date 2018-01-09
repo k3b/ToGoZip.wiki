@@ -1,5 +1,10 @@
 # ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png)  ToGoZip history.
 
+## Next release 2.0.12 (not published yet)
+
+* Translation Update: Indonesian by Ryal (ryal), 
+* Translation Update: French 2017-2018 by Poussinou
+* Translation: Vietnamese (100%) 2018 by allen44
 
 ## Next release 2.0.11.171227 (not published yet)
 

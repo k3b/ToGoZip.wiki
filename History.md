@@ -6,7 +6,7 @@
 * Translation Update: French 2017-2018 by Poussinou
 * Translation: Vietnamese (100%) 2018 by allen44
 
-## Release 2.0.11.171227 
+## Release Candidate [2.0.11.171227](https://github.com/k3b/ToGoZip/releases/tag/v2.0.11.171227)
 
 * This Version is marked for rebuild by F-Droid since december 2017 but not build yet due to fdroid-capacity problems. See https://gitlab.com/fdroid/fdroidserver/issues/449 for details.)
 

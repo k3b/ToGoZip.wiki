@@ -1,8 +1,5 @@
 ---
 
-* Version [v2.0.11.171227](https://github.com/k3b/ToGoZip/releases/download/v2.0.11.171227) is marked for rebuild by F-Droid since december 2017 but not build yet due to fdroid-capacity problems. See https://gitlab.com/fdroid/fdroidserver/issues/449 for details.)
-
-You can get the last debug-build [here](https://github.com/k3b/ToGoZip/releases/download/v2.0.11.171227/ToGoZip-Betta11.2-11.171227-debug.apk)
 
 <a href="https://f-droid.org/packages/de.k3b.android.toGoZip" target="_blank">
 <img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="100"/></a>

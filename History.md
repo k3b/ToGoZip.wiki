@@ -6,9 +6,9 @@
 * Translation Update (>= 95%): Indonesian by Ryal (ryal)
 
 
-## Next release 2.0.11.171227 (not published yet)
+## [2.0.11.171227](https://github.com/k3b/ToGoZip/releases/tag/v2.0.11.171227) Made app compatible with Android-6, -7, -8 + lots of translations
 
-* [#8 Fix](https://github.com/k3b/ToGoZip/issues/8): 
+* [#8 Fix](https://github.com/k3b/ToGoZip/issues/8):
   * Reimplemented Zip-Engine through Storage-Access-Framework
   * zipping now works with android-7 
   * Added two different zipfolder picker: 

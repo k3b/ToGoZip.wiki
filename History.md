@@ -2,9 +2,9 @@
 
 ## Next release 2.0.12 (not published yet)
 
-* Translation Update: Indonesian by Ryal (ryal), 
-* Translation Update: French 2017-2018 by Poussinou
-* Translation: Vietnamese (100%) 2018 by allen44
+* Translation New/Update (100%): Vietnamese by allen44, Japanese by naofum, Polish by sebastianoconnell1, French by Poussinou
+* Translation Update (>= 95%): Indonesian by Ryal (ryal)
+
 
 ## Next release 2.0.11.171227 (not published yet)
 

@@ -6,6 +6,7 @@
 
 App and internet homepage available in these languages:<ul>
 		<li>
+<a href="https://github.com/k3b/toGoZip/wiki/ar-home">ar</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/bn-home">bn</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/de-home">de</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/home"   >en</a>,&nbsp;

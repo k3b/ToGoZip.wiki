@@ -6,6 +6,7 @@ English:
 
 Other languages:
 
+* [ar Arabic العربية](https://github.com/k3b/toGoZip/wiki/ar-home)
 * [bn Bengali বাঙালি](https://github.com/k3b/toGoZip/wiki/bn-home)
 * [de German Deutsch](https://github.com/k3b/toGoZip/wiki/de-home)
 * [es Spanish Espanol](https://github.com/k3b/toGoZip/wiki/es-home)

@@ -1,10 +1,16 @@
 # ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png)  ToGoZip history.
 
-## Next release 2.0.12 (not published yet)
+## Next release 2.0.14 (not published yet)
+
+## [2.0.13.18130](https://github.com/k3b/ToGoZip/releases/tag/v2.0.13.18130) new translation ru ar updates bn ja
+
+* Translation New: ar, ru.
+* Translation UpdateW: bn, ja
+
+## [2.0.12.180516](https://github.com/k3b/ToGoZip/releases/tag/v2.0.12.180516) translation updates id, vi, pl, ja, fr
 
 * Translation New/Update (100%): Vietnamese by allen44, Japanese by naofum, Polish by sebastianoconnell1, French by Poussinou
 * Translation Update (>= 95%): Indonesian by Ryal (ryal)
-
 
 ## [2.0.11.171227](https://github.com/k3b/ToGoZip/releases/tag/v2.0.11.171227) Made app compatible with Android-6, -7, -8 + lots of translations
 

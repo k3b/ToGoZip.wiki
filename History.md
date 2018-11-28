@@ -1,11 +1,18 @@
 # ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png)  ToGoZip history.
 
-## Next release 2.0.14 (not published yet)
+## Next release 2.0.18 (not published yet)
+
+## [2.0.17.181130](https://github.com/k3b/ToGoZip/releases/tag/v2.0.17.181130) 
+
+* New: Settings-Menu send/view/edit/delete zip
+* New Option to have logfile in zip; 
+* New Option for automatic zip-subfolder-path creation
+* bugfix if duplicate file in zip-subfolder
 
 ## [2.0.13.18130](https://github.com/k3b/ToGoZip/releases/tag/v2.0.13.18130) new translation ru ar updates bn ja
 
 * Translation New: ar, ru.
-* Translation UpdateW: bn, ja
+* Translation Update: bn, ja
 
 ## [2.0.12.180516](https://github.com/k3b/ToGoZip/releases/tag/v2.0.12.180516) translation updates id, vi, pl, ja, fr
 

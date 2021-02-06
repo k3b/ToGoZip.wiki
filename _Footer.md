@@ -1,5 +1,10 @@
 ---
+![](https://raw.githubusercontent.com/k3b/ToGoZip/master/fastlane/metadata/android/en-US/images/featureGraphic.png)
 
+![](https://raw.githubusercontent.com/k3b/ToGoZip/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1-send.png)
+
+![](https://raw.githubusercontent.com/k3b/ToGoZip/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2-settings.png)
+---
 
 <a href="https://f-droid.org/packages/de.k3b.android.toGoZip" target="_blank">
 <img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="100"/></a>
@@ -23,6 +28,7 @@ hi,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/pt-home">pt</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/ru-home">ru</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/tr-home">tr</a>,&nbsp;
+<a href="https://github.com/k3b/toGoZip/wiki/uk-home">uk</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/vi-home">vi</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/zh-CN-home">zh-CN</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/zh-TW-home">zh-TW</a>,&nbsp;

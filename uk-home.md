@@ -1,3 +1,5 @@
+# ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png)
+
 ToGoZip: <b><i>"Додати в Zip"</i></b>
  для меню Android <i>'поділитися'/'надіслати'</i>:<br/>
  <br/>

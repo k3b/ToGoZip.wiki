@@ -21,6 +21,7 @@ Other languages:
 * [pt Portuguese Português](https://github.com/k3b/toGoZip/wiki/pt-home)
 * [ru Russian Русский](https://github.com/k3b/APhotoManager/wiki/ru-Home)
 * [tr Turkish Türk](https://github.com/k3b/toGoZip/wiki/tr-home)
+* [uk Ukrainian Українська](https://github.com/k3b/toGoZip/wiki/uk-home)
 * [vi Vietnamese Tiếng Việt](https://github.com/k3b/toGoZip/wiki/vi-home)
 * [zh-CN simplified Chinese 简体中文](https://github.com/k3b/toGoZip/wiki/zh-CN-home)
 * [zh-TW traditional Chinese 繁体中文](https://github.com/k3b/toGoZip/wiki/zh-TW-home)

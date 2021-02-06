@@ -19,7 +19,7 @@ Other languages:
 * [no Norsk Norwegian](https://github.com/k3b/toGoZip/wiki/no-home)
 * [pl Polish Polskie](https://github.com/k3b/toGoZip/wiki/pl-home)
 * [pt Portuguese Português](https://github.com/k3b/toGoZip/wiki/pt-home)
-* [ru Russian Русский](https://github.com/k3b/APhotoManager/wiki/ru-Home)
+* [ru Russian Русский](https://github.com/k3b/toGoZip/wiki/ru-Home)
 * [tr Turkish Türk](https://github.com/k3b/toGoZip/wiki/tr-home)
 * [uk Ukrainian Українська](https://github.com/k3b/toGoZip/wiki/uk-home)
 * [vi Vietnamese Tiếng Việt](https://github.com/k3b/toGoZip/wiki/vi-home)

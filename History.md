@@ -1,9 +1,14 @@
 # ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png)  ToGoZip history.
 
-## Next release 2.0.18 (not published yet)
+
+## [2.1.27.210419](https://github.com/k3b/ToGoZip/releases/tag/v2.1.27.210419)
+
+* Made compatible with android-10 (Migrated to api29, AndroidX)
+* Now requires Android-4.1 or later (minSdk-16)
 
 ## [2.0.17.181130](https://github.com/k3b/ToGoZip/releases/tag/v2.0.17.181130) 
 
+* requires Android-2.1 or later (minSdk-7). If you have Android-5 or later prefer to use 2.1.27 or later.
 * New: Settings-Menu send/view/edit/delete zip
 * New Option to have logfile in zip; 
 * New Option for automatic zip-subfolder-path creation

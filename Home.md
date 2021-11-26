@@ -18,7 +18,9 @@ that should be transfered to the desctop-pcs-s calendar.
 * Settings automatically pops up, if the zip folder is not writable.
 * [Translations](https://crowdin.com/project/togozip) : 
   * [![Crowdin](https://d322cqt584bo4o.cloudfront.net/togozip/localized.svg)](https://crowdin.com/project/togozip) [Help us to translate into other languages.](https://crowdin.com/project/togozip)
-* Minimual requirements: Works with android-2.1 (api 7) and up. apk size is only about 100 KB.
+* Minimual requirements: 
+  * Version 2.0.17 Works with android-2.1 (api 7) up to Android-5. apk size is only about 100 KB.
+  * Version 2.1.27 Works with android-4.1 (api 16) and later (including android-10). apk size is only about 200 KB.
 ​
 ## Required Android Permissions:
 * WRITE_EXTERNAL_STORAGE used to store the created/updated zip-file.

@@ -27,7 +27,6 @@ hi,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/no-home">no</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/pl-home">pl</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/pt-home">pt</a>,&nbsp;
-<a href="https://github.com/k3b/toGoZip/wiki/pt-home">pt</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/ru-home">ru</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/tr-home">tr</a>,&nbsp;
 <a href="https://github.com/k3b/toGoZip/wiki/uk-home">uk</a>,&nbsp;

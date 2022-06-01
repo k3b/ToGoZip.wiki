@@ -8,8 +8,10 @@ Other languages:
 
 * [ar Arabic العربية](https://github.com/k3b/toGoZip/wiki/ar-home)
 * [bn Bengali বাঙালি](https://github.com/k3b/toGoZip/wiki/bn-home)
+* [cs Czech Čeština](https://github.com/k3b/toGoZip/wiki/cs-home)
 * [de German Deutsch](https://github.com/k3b/toGoZip/wiki/de-home)
 * [es Spanish Espanol](https://github.com/k3b/toGoZip/wiki/es-home)
+* [eu Basque euskara](https://github.com/k3b/toGoZip/wiki/eu-home)
 * [fr French Français](https://github.com/k3b/toGoZip/wiki/fr-home)
 * hi Hindi ंदी
 * [hu Hungarian Magyar](https://github.com/k3b/toGoZip/wiki/hu-home)

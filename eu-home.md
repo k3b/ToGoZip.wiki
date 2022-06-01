@@ -1,5 +1,5 @@
 <!--!!generated from .../values-eu/fdroid.xml!!-->
-## ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) ToGoZip ('==> Zip')
+## ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-hdpi/ic_launcher.png) ToGoZip ('==> Zip')
 
 ToGoZip: Gehitu zip fitxategira Androideko bidali/partekatu menutik.
 
@@ -23,8 +23,4 @@ Beharrezko Android baimenak:
 
 .
 
-
-![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/SelectArea.png)
-
-![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Gallery.png)
 
